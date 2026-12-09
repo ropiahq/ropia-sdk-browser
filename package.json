@@ -1,0 +1,41 @@
+{
+  "name": "@ropia/browser",
+  "version": "0.1.0",
+  "description": "Ropia SDK for apps that run on a user's device: flags, configs, entitlements, kill switches and maintenance mode, decided on Ropia's side.",
+  "license": "MIT",
+  "author": "Muhammed Ogunsanya",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "feature-flags",
+    "feature-toggles",
+    "config",
+    "entitlements",
+    "kill-switch",
+    "maintenance-mode",
+    "browser",
+    "ropia"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "conformance:sync": "node scripts/sync-conformance.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  }
+}
