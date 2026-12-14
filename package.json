@@ -29,6 +29,7 @@
     "dist"
   ],
   "scripts": {
+    "prepack": "npm run build",
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json",
     "test": "node --test \"test/**/*.test.ts\"",
@@ -37,5 +38,13 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ropiahq/ropia-sdk-browser.git"
+  },
+  "homepage": "https://github.com/ropiahq/ropia-sdk-browser#readme",
+  "bugs": {
+    "url": "https://github.com/ropiahq/ropia-sdk-browser/issues"
   }
 }
